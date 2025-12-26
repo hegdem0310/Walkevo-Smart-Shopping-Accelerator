@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "246136976347",
+    "project_id": "walkevo1",
+    "storage_bucket": "walkevo1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246136976347:android:710f0d0d3d742a2728adfe",
+        "android_client_info": {
+          "package_name": "com.example.wapp2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyCuWXgW-C8Mvt9scO7L8eiss_VxkLGoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
